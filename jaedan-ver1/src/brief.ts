@@ -1,0 +1,77 @@
+export const BRIEF = {
+  brand: {
+    name: '대산 AI',
+    slogan: '자재 한 장의 차이가 전체 자재비를 바꿉니다',
+    url: 'www.daesan.ai',
+    logo: 'logo-new.png',
+  },
+  hook: {
+    lines: [
+      '재단 계산 직접 하세요?',
+      '자재가 애매하게 남지 않나요?',
+      '한 장이 더 필요한 경험 있으신가요?',
+    ],
+    mainHeadline: '재단 방식이 자재비를 결정합니다',
+    subHeadline: 'AI 재단 최적화 시스템',
+    videoBg: 'scene1.mp4',
+    duration: 6.0,
+  },
+  feature: {
+    label: 'AI vs 일반',
+    titleLine1: '일반 재단 3장',
+    titleLine2: '대산 AI 2장',
+    cards: [
+      { icon: '❌', title: '일반 방식', sub: '자재 3장 필요' },
+      { icon: '✅', title: '대산 AI', sub: '2장으로 완성' },
+      { icon: '🧩', title: 'AI 최적 배치', sub: '자동 계산' },
+      { icon: '📐', title: '일직선 재단', sub: '작업성 유지' },
+    ],
+    videoBg: 'scene2.mp4',
+    duration: 8.0,
+  },
+  social: {
+    label: '4 STEPS',
+    title: 'AI 재단 프로세스',
+    stats: [
+      { value: 3, unit: '년', desc: 'GS건설 연속 납품' },
+      { value: 98, unit: '%', desc: '자재 수율' },
+      { value: 1, unit: '위', desc: '인천 물류창고 규모' },
+    ],
+    partners: [
+      { label: 'STEP 1', icon: '📋', sub: '도면 접수' },
+      { label: 'STEP 2', icon: '🤖', sub: '배치 계산' },
+      { label: 'STEP 3', icon: '✅', sub: '최적안 확정' },
+      { label: 'STEP 4', icon: '✂️', sub: '재단 실행' },
+    ],
+    videoBg: 'scene3.mp4',
+    duration: 7.0,
+  },
+  cta: {
+    label: 'WHY DAESAN',
+    headlineLine1: '재단 도면 완성',
+    headlineLine2: '대산에서 바로 주문',
+    benefits: [
+      { icon: '🤖', text: 'AI 자동 최적화' },
+      { icon: '💰', text: '자재비 절감' },
+      { icon: '📄', text: '도면 PDF 출력' },
+      { icon: '🚚', text: '일괄 배송' },
+    ],
+    ctaText: '지금 바로 재단해보기',
+    videoBg: 'scene4.mp4',
+    duration: 6.0,
+  },
+  ending: {
+    brandName: '대산 AI',
+    tagline: '대량구매는 대산으로',
+    reasons: [
+      { icon: '🏭', text: '인천 최대 물류창고 운영' },
+      { icon: '🏗️', text: 'GS건설 3년 연속 납품업체' },
+      { icon: '🤖', text: 'AI 재단 최적화 시스템' },
+    ],
+    cta: '견적 받기 031-388-3833',
+    subline: '자재 낭비 ZERO',
+    websiteUrl: 'www.daesan.ai',
+    logo: 'logo-new.png',
+    duration: 8.0,
+  },
+};

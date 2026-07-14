@@ -1,0 +1,35 @@
+# Dependencies
+node_modules*/
+
+# macOS
+.DS_Store
+
+# Build and render output
+build/
+dist/
+out/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local agent/tool configuration and cached skills
+.agents/
+.claude/
+.codex/
+
+# Temporary files
+*.tmp
+*.swp
